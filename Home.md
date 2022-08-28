@@ -1,1 +1,1 @@
-Welcome to the cwebrtc wiki!
+[VideoCapture模块](https://github.com/chensongpoixs/cwebrtc/wiki/VideoCapture)
