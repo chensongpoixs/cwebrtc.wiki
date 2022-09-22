@@ -1,4 +1,10 @@
-# 1、bundle-only属性
+# 一、WebRTC中SDP信息类视图
+
+![WebRTC中SDP信息类视图](https://github.com/chensongpoixs/cwebrtc/blob/chensong/img/webrtc_sdp_info.png?raw=true)
+
+# 二、WebRTC中SDP字段解析
+
+## 1、bundle-only属性
 
 ```
 a=bundle-only
